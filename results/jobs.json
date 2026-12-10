@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-09",
-  "generated": "2026-12-09T22:03:29Z",
-  "count": 43,
+  "date": "2026-12-10",
+  "generated": "2026-12-10T22:02:02Z",
+  "count": 41,
   "jobs": [
     {
       "id": "wwr_emoteproductjobs",
@@ -30,6 +30,19 @@
       "rank": 2
     },
     {
+      "id": "li_4498770381",
+      "role": "Vice President, Product Management",
+      "company": "Mastercard",
+      "location": "London, England, United Kingdom",
+      "salary": "",
+      "url": "https://uk.linkedin.com/jobs/view/vice-president-product-management-at-mastercard-4498770381",
+      "source": "LinkedIn",
+      "posted": "2026-12-10",
+      "score": 8,
+      "why": "VP Product level — direct match to current level; target/known company: Mastercard",
+      "rank": 3
+    },
+    {
       "id": "cwjobs_108451037",
       "role": "Associate / Vice President, ETF Platform and Product Development",
       "company": "BlackRock",
@@ -37,10 +50,10 @@
       "salary": "Unspecified",
       "url": "https://www.totaljobs.com/job/associate-vice-president-etf-platform-and-product-development/blackrock-job108451037",
       "source": "CWJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 8,
       "why": "VP Product level — direct match to current level; Platform product leadership",
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "totaljobs_108418522",
@@ -50,10 +63,10 @@
       "salary": "Competitive",
       "url": "https://www.totaljobs.com/job/head-of-product-ai-saas/onecom-job108418522",
       "source": "TotalJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 8,
       "why": "Head of Product level; AI-led product strategy; GenAI & agentic automation",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "reed_57552175",
@@ -66,7 +79,7 @@
       "posted": "2026-11-10",
       "score": 7,
       "why": "VP Product level — direct match to current level",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "reed_57615829",
@@ -79,59 +92,7 @@
       "posted": "2026-11-26",
       "score": 7,
       "why": "Head of Product level; Platform product leadership",
-      "rank": 6
-    },
-    {
-      "id": "li_4496972566",
-      "role": "Head of Technology & Product (Director / VP / CTO Level)",
-      "company": "Zapp",
-      "location": "London, England, United Kingdom",
-      "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/head-of-technology-product-director-vp-cto-level-at-zapp-4496972566",
-      "source": "LinkedIn",
-      "posted": "2026-12-02",
-      "score": 7,
-      "why": "VP Product level — direct match to current level",
       "rank": 7
-    },
-    {
-      "id": "li_4497103984",
-      "role": "Head of Product / VP of Product",
-      "company": "givestar",
-      "location": "London, England, United Kingdom",
-      "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/head-of-product-vp-of-product-at-givestar-4497103984",
-      "source": "LinkedIn",
-      "posted": "2026-12-03",
-      "score": 7,
-      "why": "VP Product level — direct match to current level",
-      "rank": 8
-    },
-    {
-      "id": "li_4490354779",
-      "role": "Vice President, POM Product Owner",
-      "company": "BNY",
-      "location": "London, England, United Kingdom",
-      "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/vice-president-pom-product-owner-at-bny-4490354779",
-      "source": "LinkedIn",
-      "posted": "2026-12-03",
-      "score": 7,
-      "why": "VP Product level — direct match to current level",
-      "rank": 9
-    },
-    {
-      "id": "li_4490581168",
-      "role": "IPB Digital & Data Transformation - New Client Acquisition Digital Product Lead, Vice President, London",
-      "company": "JPMorganChase",
-      "location": "Greater London, England, United Kingdom",
-      "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/ipb-digital-data-transformation-new-client-acquisition-digital-product-lead-vice-president-london-at-jpmorganchase-4490581168",
-      "source": "LinkedIn",
-      "posted": "2026-12-04",
-      "score": 7,
-      "why": "VP Product level — direct match to current level",
-      "rank": 10
     },
     {
       "id": "li_2",
@@ -144,7 +105,20 @@
       "posted": "2026-12-04",
       "score": 7,
       "why": "Director level (slightly below target); AI-led product strategy; GenAI & agentic automation",
-      "rank": 11
+      "rank": 8
+    },
+    {
+      "id": "li_4490581168",
+      "role": "IPB Digital & Data Transformation - New Client Acquisition Digital Product Lead, Vice President, London",
+      "company": "JPMorganChase",
+      "location": "Greater London, England, United Kingdom",
+      "salary": "",
+      "url": "https://uk.linkedin.com/jobs/view/ipb-digital-data-transformation-new-client-acquisition-digital-product-lead-vice-president-london-at-jpmorganchase-4490581168",
+      "source": "LinkedIn",
+      "posted": "2026-12-04",
+      "score": 7,
+      "why": "VP Product level — direct match to current level",
+      "rank": 9
     },
     {
       "id": "li_100",
@@ -157,33 +131,7 @@
       "posted": "2026-12-05",
       "score": 7,
       "why": "Head of Product level; Payments & embedded finance at Planet/Collinson",
-      "rank": 12
-    },
-    {
-      "id": "li_4457302620",
-      "role": "Vice President, Product Launch",
-      "company": "HarbourVest Partners",
-      "location": "London Area, United Kingdom",
-      "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/vice-president-product-launch-at-harbourvest-partners-4457302620",
-      "source": "LinkedIn",
-      "posted": "2026-12-06",
-      "score": 7,
-      "why": "VP Product level — direct match to current level",
-      "rank": 13
-    },
-    {
-      "id": "li_4456753170",
-      "role": "Product Director - Innovation & AI",
-      "company": "Finastra",
-      "location": "London Area, United Kingdom",
-      "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/product-director-innovation-ai-at-finastra-4456753170",
-      "source": "LinkedIn",
-      "posted": "2026-12-06",
-      "score": 7,
-      "why": "Director level (slightly below target); AI-led product strategy; GenAI & agentic automation",
-      "rank": 14
+      "rank": 10
     },
     {
       "id": "li_4387132815",
@@ -196,7 +144,20 @@
       "posted": "2026-12-06",
       "score": 7,
       "why": "Director level (slightly below target); Fintech-adjacent payments experience; target/known company: Monzo",
-      "rank": 15
+      "rank": 11
+    },
+    {
+      "id": "li_4457302620",
+      "role": "Vice President, Product Launch",
+      "company": "HarbourVest Partners",
+      "location": "London Area, United Kingdom",
+      "salary": "",
+      "url": "https://uk.linkedin.com/jobs/view/vice-president-product-launch-at-harbourvest-partners-4457302620",
+      "source": "LinkedIn",
+      "posted": "2026-12-06",
+      "score": 7,
+      "why": "VP Product level — direct match to current level",
+      "rank": 12
     },
     {
       "id": "li_4499265907",
@@ -209,20 +170,7 @@
       "posted": "2026-12-07",
       "score": 7,
       "why": "CPO/SVP level — her stated next step",
-      "rank": 16
-    },
-    {
-      "id": "li_4483719337",
-      "role": "Vice President, Product Management - Web of Science Research Intelligence",
-      "company": "Clarivate",
-      "location": "London, England, United Kingdom",
-      "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/vice-president-product-management-web-of-science-research-intelligence-at-clarivate-4483719337",
-      "source": "LinkedIn",
-      "posted": "2026-12-09",
-      "score": 7,
-      "why": "VP Product level — direct match to current level",
-      "rank": 17
+      "rank": 13
     },
     {
       "id": "li_4500201022",
@@ -235,7 +183,7 @@
       "posted": "2026-12-09",
       "score": 7,
       "why": "VP Product level — direct match to current level",
-      "rank": 18
+      "rank": 14
     },
     {
       "id": "li_4484080581",
@@ -248,7 +196,20 @@
       "posted": "2026-12-09",
       "score": 7,
       "why": "CPO/SVP level — her stated next step",
-      "rank": 19
+      "rank": 15
+    },
+    {
+      "id": "li_4483719337",
+      "role": "Vice President, Product Management - Web of Science Research Intelligence",
+      "company": "Clarivate",
+      "location": "London, England, United Kingdom",
+      "salary": "",
+      "url": "https://uk.linkedin.com/jobs/view/vice-president-product-management-web-of-science-research-intelligence-at-clarivate-4483719337",
+      "source": "LinkedIn",
+      "posted": "2026-12-09",
+      "score": 7,
+      "why": "VP Product level — direct match to current level",
+      "rank": 16
     },
     {
       "id": "cwjobs_108445189",
@@ -258,10 +219,10 @@
       "salary": "Unspecified",
       "url": "https://www.totaljobs.com/job/vice-president-technology-product-manager/blackrock-job108445189",
       "source": "CWJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 7,
       "why": "VP Product level — direct match to current level",
-      "rank": 20
+      "rank": 17
     },
     {
       "id": "totaljobs_108426452",
@@ -271,10 +232,10 @@
       "salary": "Competitive",
       "url": "https://www.totaljobs.com/job/head-of-product-marketing/wordsmith-ai-ltd-job108426452",
       "source": "TotalJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 7,
       "why": "Head of Product level; AI-led product strategy; GenAI & agentic automation",
-      "rank": 21
+      "rank": 18
     },
     {
       "id": "cwjobs_108289257",
@@ -284,10 +245,10 @@
       "salary": "Competitive",
       "url": "https://www.totaljobs.com/job/head-of-product-data-domains-uk/ucb-job108289257",
       "source": "CWJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 7,
       "why": "Head of Product level; AI-led product strategy; GenAI & agentic automation",
-      "rank": 22
+      "rank": 19
     },
     {
       "id": "reed_57613012",
@@ -300,20 +261,20 @@
       "posted": "2026-11-25",
       "score": 6,
       "why": "Head of Product level",
-      "rank": 23
+      "rank": 20
     },
     {
-      "id": "li_4490011628",
-      "role": "Chief Growth Officer",
-      "company": "Numan",
-      "location": "London Area, United Kingdom",
+      "id": "li_4472832518",
+      "role": "Global Product Director- Self Service Platform",
+      "company": "Boston Consulting Group (BCG)",
+      "location": "London, England, United Kingdom",
       "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/chief-growth-officer-at-numan-4490011628",
+      "url": "https://uk.linkedin.com/jobs/view/global-product-director-self-service-platform-at-boston-consulting-group-bcg-4472832518",
       "source": "LinkedIn",
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "score": 6,
-      "why": "Acquisition/retention/monetisation specialist",
-      "rank": 24
+      "why": "Director level (slightly below target); Platform product leadership",
+      "rank": 21
     },
     {
       "id": "li_4488575732",
@@ -326,7 +287,20 @@
       "posted": "2026-12-04",
       "score": 6,
       "why": "VP Product level — direct match to current level",
-      "rank": 25
+      "rank": 22
+    },
+    {
+      "id": "li_4419869421",
+      "role": "Vice President, POM Technical Product Management",
+      "company": "BNY",
+      "location": "Manchester, England, United Kingdom",
+      "salary": "",
+      "url": "https://uk.linkedin.com/jobs/view/vice-president-pom-technical-product-management-at-bny-4419869421",
+      "source": "LinkedIn",
+      "posted": "2026-12-07",
+      "score": 6,
+      "why": "VP Product level — direct match to current level",
+      "rank": 23
     },
     {
       "id": "li_4490853692",
@@ -339,6 +313,32 @@
       "posted": "2026-12-09",
       "score": 6,
       "why": "VP Product level — direct match to current level",
+      "rank": 24
+    },
+    {
+      "id": "li_4499726319",
+      "role": "Senior VP of Product Management",
+      "company": "Experis UK",
+      "location": "United Kingdom",
+      "salary": "",
+      "url": "https://uk.linkedin.com/jobs/view/senior-vp-of-product-management-at-experis-uk-4499726319",
+      "source": "LinkedIn",
+      "posted": "2026-12-10",
+      "score": 6,
+      "why": "VP Product level — direct match to current level",
+      "rank": 25
+    },
+    {
+      "id": "totaljobs_108411328",
+      "role": "VP, Product (Workspace)",
+      "company": "WPP GROUP PLC",
+      "location": "South East",
+      "salary": "Competitive",
+      "url": "https://www.totaljobs.com/job/vp-product-workspace/wpp-group-plc-job108411328",
+      "source": "TotalJobs",
+      "posted": "2026-12-10",
+      "score": 6,
+      "why": "VP Product level — direct match to current level",
       "rank": 26
     },
     {
@@ -349,20 +349,20 @@
       "salary": "Competitive",
       "url": "https://www.totaljobs.com/job/vp-product-management-12-month-fixed-term-contract/brookfield-global-asset-management-limited-job108412985",
       "source": "TotalJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 6,
       "why": "VP Product level — direct match to current level",
       "rank": 27
     },
     {
-      "id": "totaljobs_108411328",
-      "role": "VP, Product (Workspace)",
-      "company": "WPP GROUP PLC",
+      "id": "totaljobs_108288950",
+      "role": "Head of Technology & Product (Director / VP / CTO Level)",
+      "company": "Zapp",
       "location": "South East",
       "salary": "Competitive",
-      "url": "https://www.totaljobs.com/job/vp-product-workspace/wpp-group-plc-job108411328",
+      "url": "https://www.totaljobs.com/job/head-of-technology-product-director-vp-cto-level/zapp-job108288950",
       "source": "TotalJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 6,
       "why": "VP Product level — direct match to current level",
       "rank": 28
@@ -375,7 +375,7 @@
       "salary": "Competitive",
       "url": "https://www.totaljobs.com/job/fund-accounting-uk-corporation-tax-oversight-governance-vice-president/hackajob-ltd-job108376150",
       "source": "TotalJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 6,
       "why": "VP Product level — direct match to current level",
       "rank": 29
@@ -388,7 +388,7 @@
       "salary": "Unspecified",
       "url": "https://www.totaljobs.com/job/vice-president-of-operations/american-express-job108446740",
       "source": "CWJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 6,
       "why": "VP Product level — direct match to current level",
       "rank": 30
@@ -401,7 +401,7 @@
       "salary": "Competitive",
       "url": "https://www.totaljobs.com/job/senior-vice-president-product-manager/hackajob-ltd-job108440589",
       "source": "CWJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 6,
       "why": "CPO/SVP level — her stated next step",
       "rank": 31
@@ -414,7 +414,7 @@
       "salary": "Competitive",
       "url": "https://www.totaljobs.com/job/vice-president-pom-product-owner/the-bank-of-new-york-mellon-job108343686",
       "source": "CWJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 6,
       "why": "VP Product level — direct match to current level",
       "rank": 32
@@ -427,7 +427,7 @@
       "salary": "Competitive",
       "url": "https://www.totaljobs.com/job/senior-vice-president-product-design/the-bank-of-new-york-mellon-job108353169",
       "source": "CWJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 6,
       "why": "CPO/SVP level — her stated next step",
       "rank": 33
@@ -440,20 +440,20 @@
       "salary": "Competitive",
       "url": "https://www.totaljobs.com/job/senior-vice-president-product-manager/the-bank-of-new-york-mellon-job108430348",
       "source": "CWJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 6,
       "why": "CPO/SVP level — her stated next step",
       "rank": 34
     },
     {
-      "id": "totaljobs_108353402",
+      "id": "totaljobs_108348327",
       "role": "Chief Product Officer",
-      "company": "UFORCE Ltd",
+      "company": "House of CB",
       "location": "South East",
       "salary": "Competitive",
-      "url": "https://www.totaljobs.com/job/chief-product-officer/uforce-ltd-job108353402",
+      "url": "https://www.totaljobs.com/job/chief-product-officer/house-of-cb-job108348327",
       "source": "TotalJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 6,
       "why": "CPO/SVP level — her stated next step",
       "rank": 35
@@ -466,20 +466,20 @@
       "salary": "Competitive",
       "url": "https://www.totaljobs.com/job/head-of-product/hackajob-ltd-job108316841",
       "source": "TotalJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 6,
       "why": "Head of Product level",
       "rank": 36
     },
     {
-      "id": "totaljobs_108348327",
+      "id": "totaljobs_108353402",
       "role": "Chief Product Officer",
-      "company": "House of CB",
+      "company": "UFORCE Ltd",
       "location": "South East",
       "salary": "Competitive",
-      "url": "https://www.totaljobs.com/job/chief-product-officer/house-of-cb-job108348327",
+      "url": "https://www.totaljobs.com/job/chief-product-officer/uforce-ltd-job108353402",
       "source": "TotalJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 6,
       "why": "CPO/SVP level — her stated next step",
       "rank": 37
@@ -492,7 +492,7 @@
       "salary": "Competitive",
       "url": "https://www.totaljobs.com/job/assembly-partner/cluttons-job108342297",
       "source": "CWJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 6,
       "why": "CPO/SVP level — her stated next step",
       "rank": 38
@@ -505,7 +505,7 @@
       "salary": "£140,000 - £160,000 + Bonus potential + Extensive Benefits package",
       "url": "https://www.totaljobs.com/job/head-of-product-design/hireful-job108388207",
       "source": "TotalJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 6,
       "why": "Head of Product level",
       "rank": 39
@@ -518,36 +518,10 @@
       "salary": "Competitive",
       "url": "https://www.totaljobs.com/job/head-of-product/premium-credit-job108374800",
       "source": "TotalJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 6,
       "why": "Head of Product level",
       "rank": 40
-    },
-    {
-      "id": "totaljobs_108361424",
-      "role": "AI Product Director",
-      "company": "Map Group (Uk) Ltd",
-      "location": "South East",
-      "salary": "Competitive",
-      "url": "https://www.totaljobs.com/job/ai-product-director/map-group-uk-ltd-job108361424",
-      "source": "TotalJobs",
-      "posted": "2026-12-09",
-      "score": 6,
-      "why": "Director level (slightly below target); AI-led product strategy; GenAI & agentic automation",
-      "rank": 41
-    },
-    {
-      "id": "totaljobs_108439582",
-      "role": "Product Director, Flex (Borrowing)",
-      "company": "Monzo",
-      "location": "London",
-      "salary": "",
-      "url": "https://www.totaljobs.com/job/product-director-flex-borrowing/monzo-job108439582",
-      "source": "TotalJobs",
-      "posted": "2026-12-09",
-      "score": 6,
-      "why": "Director level (slightly below target); target/known company: Monzo",
-      "rank": 42
     },
     {
       "id": "totaljobs_108291357",
@@ -557,10 +531,10 @@
       "salary": "Competitive",
       "url": "https://www.totaljobs.com/job/director-of-product-service-openings/generator-creative-energy-limited-job108291357",
       "source": "TotalJobs",
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "score": 6,
       "why": "Director level (slightly below target); Ensek (Centrica) energy platform; Look After My Bills",
-      "rank": 43
+      "rank": 41
     }
   ]
 }
