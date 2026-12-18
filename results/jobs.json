@@ -1,46 +1,33 @@
 {
-  "date": "2026-12-17",
-  "generated": "2026-12-17T22:52:08Z",
-  "count": 22,
+  "date": "2026-12-18",
+  "generated": "2026-12-18T22:53:27Z",
+  "count": 19,
   "jobs": [
     {
       "id": "wwr_emoteproductjobs",
       "role": "VP, Product Management",
-      "company": "6sense",
+      "company": "LaunchDarkly",
       "location": "Anywhere In The World (Remote)",
       "salary": "",
-      "url": "https://weworkremotely.com/remote-jobs/6sense-vp-product-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-vp-product-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
       "source": "WeWorkRemotely",
-      "posted": "Wed, 02 Dec 2026",
-      "score": 10,
-      "why": "VP Product level — direct match to current level; Acquisition/retention/monetisation specialist",
+      "posted": "Thu, 26 Nov 2026",
+      "score": 9,
+      "why": "VP Product level — direct match to current level; AI-led product strategy; GenAI & agentic automation",
       "rank": 1
     },
     {
-      "id": "li_4501373143",
+      "id": "li_4504102529",
       "role": "Head of Product - Customer Growth",
       "company": "DC Thomson",
-      "location": "Aberdeen, Scotland, United Kingdom",
-      "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/head-of-product-customer-growth-at-dc-thomson-4501373143",
-      "source": "LinkedIn",
-      "posted": "2026-12-11",
-      "score": 7,
-      "why": "Head of Product level; Acquisition/retention/monetisation specialist",
-      "rank": 2
-    },
-    {
-      "id": "li_4499796992",
-      "role": "Product Management, Senior Vice President",
-      "company": "Archer",
       "location": "London, England, United Kingdom",
       "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/product-management-senior-vice-president-at-archer-4499796992",
+      "url": "https://uk.linkedin.com/jobs/view/head-of-product-customer-growth-at-dc-thomson-4504102529",
       "source": "LinkedIn",
-      "posted": "2026-12-11",
-      "score": 7,
-      "why": "CPO/SVP level — her stated next step",
-      "rank": 3
+      "posted": "2026-12-18",
+      "score": 8,
+      "why": "Head of Product level; Acquisition/retention/monetisation specialist",
+      "rank": 2
     },
     {
       "id": "li_4500513901",
@@ -53,7 +40,7 @@
       "posted": "2026-12-11",
       "score": 7,
       "why": "VP Product level — direct match to current level",
-      "rank": 4
+      "rank": 3
     },
     {
       "id": "li_4501213469",
@@ -66,7 +53,7 @@
       "posted": "2026-12-14",
       "score": 7,
       "why": "Head of Product level; AI-led product strategy; GenAI & agentic automation",
-      "rank": 5
+      "rank": 4
     },
     {
       "id": "li_4501208839",
@@ -79,17 +66,30 @@
       "posted": "2026-12-14",
       "score": 7,
       "why": "Head of Product level; Payments & embedded finance at Planet/Collinson",
+      "rank": 5
+    },
+    {
+      "id": "li_4494110329",
+      "role": "Vice President, Technology Product Manager",
+      "company": "BlackRock",
+      "location": "London, England, United Kingdom",
+      "salary": "",
+      "url": "https://uk.linkedin.com/jobs/view/vice-president-technology-product-manager-at-blackrock-4494110329",
+      "source": "LinkedIn",
+      "posted": "2026-12-15",
+      "score": 7,
+      "why": "VP Product level — direct match to current level",
       "rank": 6
     },
     {
-      "id": "li_4480627203",
-      "role": "Head of Product / VP of Product",
-      "company": "givestar",
-      "location": "Greater London, England, United Kingdom",
+      "id": "li_4501474480",
+      "role": "Goldman Sachs Asset & Wealth Management - ETF Product Strategy & Development - Vice President - London",
+      "company": "Goldman Sachs",
+      "location": "London, England, United Kingdom",
       "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/head-of-product-vp-of-product-at-givestar-4480627203",
+      "url": "https://uk.linkedin.com/jobs/view/goldman-sachs-asset-wealth-management-etf-product-strategy-development-vice-president-london-at-goldman-sachs-4501474480",
       "source": "LinkedIn",
-      "posted": "2026-12-14",
+      "posted": "2026-12-15",
       "score": 7,
       "why": "VP Product level — direct match to current level",
       "rank": 7
@@ -108,32 +108,6 @@
       "rank": 8
     },
     {
-      "id": "li_4494110329",
-      "role": "Vice President, Technology Product Manager",
-      "company": "BlackRock",
-      "location": "London, England, United Kingdom",
-      "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/vice-president-technology-product-manager-at-blackrock-4494110329",
-      "source": "LinkedIn",
-      "posted": "2026-12-15",
-      "score": 7,
-      "why": "VP Product level — direct match to current level",
-      "rank": 9
-    },
-    {
-      "id": "li_4501474480",
-      "role": "Goldman Sachs Asset & Wealth Management - ETF Product Strategy & Development - Vice President - London",
-      "company": "Goldman Sachs",
-      "location": "London, England, United Kingdom",
-      "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/goldman-sachs-asset-wealth-management-etf-product-strategy-development-vice-president-london-at-goldman-sachs-4501474480",
-      "source": "LinkedIn",
-      "posted": "2026-12-15",
-      "score": 7,
-      "why": "VP Product level — direct match to current level",
-      "rank": 10
-    },
-    {
       "id": "li_12",
       "role": "VP Product Management 12 Month Fixed-Term Contract",
       "company": "Brookfield",
@@ -144,20 +118,20 @@
       "posted": "2026-12-15",
       "score": 7,
       "why": "VP Product level — direct match to current level",
-      "rank": 11
+      "rank": 9
     },
     {
-      "id": "li_2",
-      "role": "Head of Product - Direct to Consumer (D2C)",
-      "company": "Equifax",
-      "location": "London, England, United Kingdom",
+      "id": "li_4480627203",
+      "role": "Head of Product / VP of Product",
+      "company": "givestar",
+      "location": "Greater London, England, United Kingdom",
       "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/head-of-product-direct-to-consumer-d2c-at-equifax-4486096205",
+      "url": "https://uk.linkedin.com/jobs/view/head-of-product-vp-of-product-at-givestar-4480627203",
       "source": "LinkedIn",
-      "posted": "2026-12-16",
+      "posted": "2026-12-18",
       "score": 7,
-      "why": "Head of Product level; Consumer platforms across all roles",
-      "rank": 12
+      "why": "VP Product level — direct match to current level",
+      "rank": 10
     },
     {
       "id": "li_4500201022",
@@ -167,49 +141,36 @@
       "salary": "",
       "url": "https://uk.linkedin.com/jobs/view/head-of-product-fixed-income-vice-president-at-state-street-4500201022",
       "source": "LinkedIn",
-      "posted": "2026-12-17",
+      "posted": "2026-12-18",
       "score": 7,
       "why": "VP Product level — direct match to current level",
-      "rank": 13
+      "rank": 11
     },
     {
-      "id": "li_4502452773",
-      "role": "Director of Product, Emerging Payment Rails",
-      "company": "American Express",
+      "id": "li_4504115379",
+      "role": "Senior Vice President, POM Product Management",
+      "company": "BNY",
       "location": "London, England, United Kingdom",
       "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/director-of-product-emerging-payment-rails-at-american-express-4502452773",
+      "url": "https://uk.linkedin.com/jobs/view/senior-vice-president-pom-product-management-at-bny-4504115379",
       "source": "LinkedIn",
-      "posted": "2026-12-17",
+      "posted": "2026-12-18",
       "score": 7,
-      "why": "Director level (slightly below target); AI-led product strategy; GenAI & agentic automation",
-      "rank": 14
-    },
-    {
-      "id": "li_4499193171",
-      "role": "Head of Product",
-      "company": "Ignite",
-      "location": "London Area, United Kingdom",
-      "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/head-of-product-at-ignite-4499193171",
-      "source": "LinkedIn",
-      "posted": "2026-12-11",
-      "score": 6,
-      "why": "Head of Product level",
-      "rank": 15
-    },
-    {
-      "id": "li_4500112428",
-      "role": "Senior Vice President, Product Manager",
-      "company": "Archer",
-      "location": "Manchester, England, United Kingdom",
-      "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/senior-vice-president-product-manager-at-archer-4500112428",
-      "source": "LinkedIn",
-      "posted": "2026-12-11",
-      "score": 6,
       "why": "CPO/SVP level — her stated next step",
-      "rank": 16
+      "rank": 12
+    },
+    {
+      "id": "li_2",
+      "role": "Senior Vice President, Product Manager – Digital Assets",
+      "company": "BNY",
+      "location": "London, England, United Kingdom",
+      "salary": "",
+      "url": "https://uk.linkedin.com/jobs/view/senior-vice-president-product-manager-%E2%80%93-digital-assets-at-bny-4414979560",
+      "source": "LinkedIn",
+      "posted": "2026-12-18",
+      "score": 7,
+      "why": "CPO/SVP level — her stated next step",
+      "rank": 13
     },
     {
       "id": "li_4501231907",
@@ -222,20 +183,7 @@
       "posted": "2026-12-14",
       "score": 6,
       "why": "Head of Product level",
-      "rank": 17
-    },
-    {
-      "id": "li_4492389110",
-      "role": "Head of Product, Exchange - Traded Products",
-      "company": "Tickmill",
-      "location": "London Area, United Kingdom",
-      "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/head-of-product-exchange-traded-products-at-tickmill-4492389110",
-      "source": "LinkedIn",
-      "posted": "2026-12-14",
-      "score": 6,
-      "why": "Head of Product level",
-      "rank": 18
+      "rank": 14
     },
     {
       "id": "li_4501462956",
@@ -248,7 +196,20 @@
       "posted": "2026-12-15",
       "score": 6,
       "why": "Head of Product level",
-      "rank": 19
+      "rank": 15
+    },
+    {
+      "id": "li_4502626794",
+      "role": "VP Innovation & Product Development",
+      "company": "Hartmann Young",
+      "location": "England, United Kingdom",
+      "salary": "",
+      "url": "https://uk.linkedin.com/jobs/view/vp-innovation-product-development-at-hartmann-young-4502626794",
+      "source": "LinkedIn",
+      "posted": "2026-12-15",
+      "score": 6,
+      "why": "VP Product level — direct match to current level",
+      "rank": 16
     },
     {
       "id": "li_4501472197",
@@ -261,33 +222,33 @@
       "posted": "2026-12-15",
       "score": 6,
       "why": "Head of Product level",
-      "rank": 20
+      "rank": 17
     },
     {
-      "id": "li_4501191727",
-      "role": "Director, Product Management",
-      "company": "Mastercard",
+      "id": "li_4504109247",
+      "role": "Head of Product & Technology",
+      "company": "The Digital Recruitment Company",
       "location": "London, England, United Kingdom",
       "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/director-product-management-at-mastercard-4501191727",
+      "url": "https://uk.linkedin.com/jobs/view/head-of-product-technology-at-the-digital-recruitment-company-4504109247",
       "source": "LinkedIn",
-      "posted": "2026-12-16",
+      "posted": "2026-12-18",
       "score": 6,
-      "why": "Director level (slightly below target); target/known company: Mastercard",
-      "rank": 21
+      "why": "Head of Product level",
+      "rank": 18
     },
     {
-      "id": "li_4495201493",
-      "role": "Senior Vice President, Product Manager",
-      "company": "BNY",
-      "location": "Manchester, England, United Kingdom",
+      "id": "li_4504110372",
+      "role": "Head of Product",
+      "company": "Ark Curriculum Plus",
+      "location": "London Area, United Kingdom",
       "salary": "",
-      "url": "https://uk.linkedin.com/jobs/view/senior-vice-president-product-manager-at-bny-4495201493",
+      "url": "https://uk.linkedin.com/jobs/view/head-of-product-at-ark-curriculum-plus-4504110372",
       "source": "LinkedIn",
-      "posted": "2026-12-17",
+      "posted": "2026-12-18",
       "score": 6,
-      "why": "CPO/SVP level — her stated next step",
-      "rank": 22
+      "why": "Head of Product level",
+      "rank": 19
     }
   ]
 }
